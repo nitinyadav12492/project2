@@ -1,0 +1,67 @@
+.hero{
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #fff;
+}h1{
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+.tabs{
+  display: flex;
+  justify-content: center;
+  gap:1px;
+ }
+.tabs button{
+ border:none;
+ padding: 10px 20px;
+ cursor: pointer;
+ border-radius: 1px;
+}
+.search-box{
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: auto;
+  background-color: white;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid black;
+}
+.search-box input{
+  padding: 2px 15px;
+}
+.search-box select{
+  padding: 10px;
+  border: 1px solid black;
+  flex: 1;
+}
+
+.Search-btn{
+  padding: 8px 30px;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.para{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  max-width: 500px;
+  border: 1px solid black;
+  margin: auto;
+  font-size: small;
+  padding: 3px 3px;
+  margin-bottom: 60px;
+}
+.owner p{
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.postbtn{
+  background-color: green;
+  color: #fff;
+  padding: 8px 16px ;
+  border: none;
+  border-radius: 1px;
+}
